@@ -17,7 +17,8 @@
         "base"
     ],
     "extra": {
-        "preview_url": "https://templates.microweber.com/photographer/public"
+        "preview_url": "https://templates.microweber.com/photographer/public",
+        "target-dir": "Photographer"
     },
-    "target-dir": "Photographer"
+    "license": "MIT"
 }
