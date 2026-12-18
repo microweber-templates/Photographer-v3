@@ -37,7 +37,7 @@
         cursor: pointer;
     }
     .lens-burger svg { width: 25px; height: 25px; display: block; }
-    .lens-burger path { fill: none; stroke: #fff; stroke-width: 5.5; }
+    .lens-burger path { fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: butt; }
     .lens-hero { position: relative; height: 1000px; overflow: hidden; background: #232323; }
     .lens-hero video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
     .lens-overlay { position: absolute; inset: 0; background: rgba(0, 0, 0, 0.65); }
@@ -105,8 +105,9 @@
     .lens-footer small { font-size: 14px; line-height: 14px; font-weight: 400; }
     @media (max-width: 700px) {
         .lens-header { height: 113px; padding: 0 44px 0 8px; }
+        .lens-hero { height: 944px; }
         .lens-hero h2 { font-size: 32px; line-height: 48px; }
-        .lens-footer { min-height: 116px; padding-left: 18px; }
+        .lens-footer { min-height: 116px; padding: 0; justify-content: center; }
         .lens-gallery { grid-template-columns: 1fr; }
         .lens-gallery img,
         .lens-gallery img:nth-child(4),
@@ -124,10 +125,10 @@
     <header class="lens-header">
         <a class="lens-wordmark" href="#top"><span><b>PHOTO</b>GRAPHER</span></a>
         <button class="lens-burger" type="button" aria-label="Menu">
-            <svg viewBox="0 0 100 100" aria-hidden="true">
-                <path d="m 70,33 h -40 c 0,0 -6,1.368796 -6,8.5 0,7.131204 6,8.5013 6,8.5013 l 20,-0.0013"></path>
-                <path d="m 70,50 h -40"></path>
-                <path d="m 69.575405,67.073826 h -40 c -5.592752,0 -6.873604,-9.348582 1.371031,-9.348582 8.244634,0 19.053564,21.797129 19.053564,12.274756 l 0,-40"></path>
+            <svg viewBox="0 0 25 25" aria-hidden="true">
+                <path d="M3 6.5h19"></path>
+                <path d="M3 12.5h19"></path>
+                <path d="M3 18.5h19"></path>
             </svg>
         </button>
     </header>
