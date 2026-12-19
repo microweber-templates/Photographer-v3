@@ -55,18 +55,29 @@
         margin: 0 0 8px;
         font-size: 52px;
         font-weight: 400;
-        line-height: 78px;
+        line-height: 62px;
         color: #fff;
-        text-align: left;
-        white-space: nowrap;
+        text-align: center;
+        letter-spacing: 0.5px;
     }
+    .lens-hero h2 b { font-weight: 700; }
     .lens-hero p {
-        margin: 0 0 64px;
+        margin: 0 0 28px;
         font-size: 16px;
         font-weight: 400;
         line-height: 24px;
         color: #fff;
-        text-align: left;
+        text-align: center;
+    }
+    a.lens-down {
+        width: 46px;
+        height: 46px;
+        min-height: 46px;
+        padding: 0;
+        border-radius: 50%;
+        border: 2px solid #fff;
+        background: transparent;
+        color: #fff;
     }
     .lens a.lens-btn {
         display: inline-flex;
@@ -90,10 +101,30 @@
         width: calc(100% + 24px);
         margin-left: -12px;
     }
+    .lens-gallery figure { position: relative; margin: 0; }
     .lens-gallery img { width: 100%; height: 500px; object-fit: cover; display: block; }
-    .lens-gallery img:nth-child(4),
-    .lens-gallery img:nth-child(5),
-    .lens-gallery img:nth-child(6) { height: 286px; }
+    .lens-gallery figure:nth-child(4) img,
+    .lens-gallery figure:nth-child(5) img,
+    .lens-gallery figure:nth-child(6) img { height: 286px; }
+    .lens-gallery figcaption {
+        position: absolute;
+        left: 16px;
+        right: 16px;
+        bottom: 14px;
+        color: #fff;
+        font-size: 13px;
+        font-weight: 500;
+        line-height: 16px;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+    }
+    .lens-gallery figcaption small {
+        display: block;
+        margin-top: 4px;
+        font-size: 11px;
+        font-weight: 400;
+        letter-spacing: 0.02em;
+    }
     .lens-footer {
         background: rgb(49, 49, 49);
         min-height: 96px;
@@ -110,12 +141,12 @@
         .lens-footer { min-height: 116px; padding: 0; justify-content: center; }
         .lens-gallery { grid-template-columns: 1fr; }
         .lens-gallery img,
-        .lens-gallery img:nth-child(4),
-        .lens-gallery img:nth-child(5),
-        .lens-gallery img:nth-child(6) { height: 266px; }
-        .lens-gallery img:nth-child(1),
-        .lens-gallery img:nth-child(7),
-        .lens-gallery img:nth-child(8) { height: 500px; }
+        .lens-gallery figure:nth-child(4) img,
+        .lens-gallery figure:nth-child(5) img,
+        .lens-gallery figure:nth-child(6) img { height: 266px; }
+        .lens-gallery figure:nth-child(1) img,
+        .lens-gallery figure:nth-child(7) img,
+        .lens-gallery figure:nth-child(8) img { height: 500px; }
     }
 </style>
 @endsection
@@ -137,28 +168,26 @@
         <video autoplay muted loop playsinline src="{{ template_asset('img/demo/photographer.mp4') }}"></video>
         <div class="lens-overlay"></div>
         <div class="lens-hero-copy">
-            <h2>Your Awesome Title Here</h2>
-            <p>Leave application now and get -20% discount <br>for your first repair</p>
-            <a class="lens-btn" href="#gallery">
+            <h2><b>WELCOME TO</b> PHOTOGRAPHER</h2>
+            <p>PHOTOGRAPHY CSS TEMPLATE by Microweber<br>with full-width image gallery</p>
+            <a class="lens-btn lens-down" href="#gallery" aria-label="Gallery">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
-                    <path d="M12 7.5v8M8.6 12.4 12 15.8l3.4-3.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                    <path d="M12 6.5v9M8.2 12.2 12 16l3.8-3.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
                 </svg>
-                Get a Discount
             </a>
         </div>
     </section>
 
     <section class="lens-gallery" id="gallery" aria-label="Gallery">
-        <img src="{{ template_asset('img/demo/usgs-4mmgxltyznw-unsplash.jpg') }}" alt="Cliff and green water">
-        <img src="{{ template_asset('img/demo/nadine-shaabana-2jjdztll6ea-unsplash.jpg') }}" alt="Portrait in warm light">
-        <img src="{{ template_asset('img/demo/saulius-sutkus-oinghjna1rg-unsplash.jpg') }}" alt="Street photograph">
-        <img src="{{ template_asset('img/demo/tobias-keller-73f4pkoukm0-unsplash.jpg') }}" alt="Mountain ridge">
-        <img src="{{ template_asset('img/demo/luca-bravo-zajdgnxsmeg-unsplash.jpg') }}" alt="Forest canopy">
-        <img src="{{ template_asset('img/demo/jimmy-conover-cqkc4f3k7p8-unsplash.jpg') }}" alt="Coast path">
-        <img src="{{ template_asset('img/demo/jc-gellidon-khqmo4t-rs0-unsplash.jpg') }}" alt="City night">
-        <img src="{{ template_asset('img/demo/eulauretta-44xot-6mfhy-unsplash.jpg') }}" alt="Hands and fabric">
-        <img src="{{ template_asset('img/demo/annie-spratt-vwfiburck8s-unsplash.jpg') }}" alt="Tabletop still life">
+        <figure><img src="{{ template_asset('img/demo/usgs-4mmgxltyznw-unsplash.jpg') }}" alt="BIODISEL SQUID"><figcaption>BIODISEL SQUID</figcaption></figure>
+        <figure><img src="{{ template_asset('img/demo/nadine-shaabana-2jjdztll6ea-unsplash.jpg') }}" alt="RACLETTE TAXIDERMY"><figcaption>RACLETTE TAXIDERMY</figcaption></figure>
+        <figure><img src="{{ template_asset('img/demo/saulius-sutkus-oinghjna1rg-unsplash.jpg') }}" alt="HUMBLERAG BRUNCH"><figcaption>HUMBLERAG BRUNCH</figcaption></figure>
+        <figure><img src="{{ template_asset('img/demo/tobias-keller-73f4pkoukm0-unsplash.jpg') }}" alt="SUCCULENTS CHAMBRAY"><figcaption>SUCCULENTS CHAMBRAY</figcaption></figure>
+        <figure><img src="{{ template_asset('img/demo/luca-bravo-zajdgnxsmeg-unsplash.jpg') }}" alt="FREEGAN AESTETHIC"><figcaption>FREEGAN AESTETHIC<small>AWESOME SUBTITLE GOES HERE</small></figcaption></figure>
+        <figure><img src="{{ template_asset('img/demo/jimmy-conover-cqkc4f3k7p8-unsplash.jpg') }}" alt="TAYAKI VEGAN"><figcaption>TAYAKI VEGAN</figcaption></figure>
+        <figure><img src="{{ template_asset('img/demo/jc-gellidon-khqmo4t-rs0-unsplash.jpg') }}" alt="THUNDERCATS SANTO"><figcaption>THUNDERCATS SANTO</figcaption></figure>
+        <figure><img src="{{ template_asset('img/demo/eulauretta-44xot-6mfhy-unsplash.jpg') }}" alt="WAYFARERS YUCCIE"><figcaption>WAYFARERS YUCCIE</figcaption></figure>
+        <figure><img src="{{ template_asset('img/demo/annie-spratt-vwfiburck8s-unsplash.jpg') }}" alt="DISRUPT STREET"><figcaption>DISRUPT STREET</figcaption></figure>
     </section>
 
     <footer class="lens-footer">
