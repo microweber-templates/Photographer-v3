@@ -98,8 +98,8 @@
     .lens-gallery {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
-        width: calc(100% + 24px);
-        margin-left: -12px;
+        width: 100%;
+        margin-left: 0;
     }
     .lens-gallery figure { position: relative; margin: 0; }
     .lens-gallery img { width: 100%; height: 500px; object-fit: cover; display: block; }
@@ -108,8 +108,8 @@
     .lens-gallery figure:nth-child(6) img { height: 286px; }
     .lens-gallery figcaption {
         position: absolute;
-        left: 16px;
-        right: 16px;
+        left: 20px;
+        right: 20px;
         bottom: 14px;
         color: #fff;
         font-size: 13px;
