@@ -152,6 +152,7 @@
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 <div class="lens" id="top">
     <header class="lens-header">
         <a class="lens-wordmark" href="#top"><span><b>PHOTO</b>GRAPHER</span></a>
@@ -193,5 +194,6 @@
     <footer class="lens-footer">
         <small>© All Rights Reserved.</small>
     </footer>
+</div>
 </div>
 @endsection
